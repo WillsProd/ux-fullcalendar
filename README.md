@@ -189,7 +189,7 @@ Contributions are welcome! Feel free to:
 
 This project is licensed under the [MIT](LICENSE).
 
-## 👨‍💻 Auteur
+## 👨‍💻 Author
 
 Created By [Willy Natan](https://github.com/willsProd) - Feel free to follow me for more Symfony projects!
 
