@@ -1,0 +1,25 @@
+{
+  "name": "@willsprod/ux-fullcalendar",
+  "version": "1.0.0",
+  "symfony": {
+    "controllers": {
+      "calendar": {
+        "main": "dist/controller.js",
+        "fetch": "eager",
+        "enabled": true
+      }
+    },
+    "importmap": {
+      "@hotwired/stimulus": "^3.0.0",
+      "toastify-js": "^1.12.0"
+    }
+  },
+  "peerDependencies": {
+    "@hotwired/stimulus": "^3.0.0",
+    "toastify-js": "^1.12.0"
+  },
+  "devDependencies": {
+    "@hotwired/stimulus": "^3.0.0",
+    "toastify-js": "^1.12.0"
+  }
+}

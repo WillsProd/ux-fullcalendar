@@ -1,0 +1,50 @@
+{
+  "name": "willsprod/ux-fullcalendar",
+  "type": "symfony-bundle",
+  "description": "FullCalendar integration for Symfony",
+  "version": "1.0.0",
+  "keywords": [
+    "symfony-ux"
+  ],
+  "homepage": "https://symfony.com",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "WillsProd",
+      "email": "contact.willsprod@gmail.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "WillsProd\\UX\\FullCalendar\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "WillsProd\\UX\\FullCalendar\\Tests\\": "tests/"
+    }
+  },
+  "require": {
+    "php": ">=8.1",
+    "symfony/config": "^5.4|^6.0|^7.0",
+    "symfony/dependency-injection": "^5.4|^6.0|^7.0",
+    "symfony/http-kernel": "^5.4|^6.0|^7.0",
+    "symfony/stimulus-bundle": "^2.9.1"
+  },
+  "require-dev": {
+    "symfony/framework-bundle": "^5.4|^6.0|^7.0",
+    "symfony/phpunit-bridge": "^5.4|^6.0|^7.0",
+    "symfony/twig-bundle": "^5.4|^6.0|^7.0",
+    "symfony/var-dumper": "^5.4|^6.0|^7.0"
+  },
+  "conflict": {
+    "symfony/flex": "<1.13"
+  },
+  "extra": {
+    "thanks": {
+      "name": "symfony/ux",
+      "url": "https://github.com/symfony/ux"
+    }
+  },
+  "minimum-stability": "dev"
+}
